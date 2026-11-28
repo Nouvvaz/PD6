@@ -4,7 +4,7 @@ Sistema en Java para administrar stands, editoriales, reservaciones y los pagos 
 
 ## Requisitos
 
-- JDK 17 o superior
+- JDK 25 o superior
 - Maven 3.8+
 
 ## Ejecucion
@@ -198,4 +198,4 @@ Las excepciones de datos se lanzan en la capa de persistencia (porque solo ahi s
 
 ## Entrega
 
-- Video de explicacion (maximo 5 min): _pendiente de agregar el enlace_
+- Video de explicacion (maximo 5 min): https://drive.google.com/file/d/1K-3fZuUF8bvKWAFJDOlYB0AJZW7TaCBP/view?usp=sharing
